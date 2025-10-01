@@ -1,0 +1,22 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color:cornsilk;
+}
+.header{
+    text-align: center;
+    padding: 20px;
+    background-color: aqua;
+}
+.principal{
+    display: flex; /*Siempre para los elemwntos en linea*/
+    gap: 10px;
+    margin-top: 10px;
+}
+.caja{
+    flex: 1 ;/*Reparte espacios iguales*/
+    padding: 20px;
+    background: paleturquoise;
+    border-radius: 6px;
+}
